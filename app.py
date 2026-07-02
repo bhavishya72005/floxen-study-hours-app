@@ -170,11 +170,14 @@ def register():
 
         users_collection.insert_one(new_user)
 
-        if send_notification_email(email, WELCOME_EMAIL_SUBJECT, WELCOME_EMAIL_BODY):
-            users_collection.update_one(
-                {"email": email},
-                {"$set": {"welcome_email_sent": True}}
-            )
+        try:
+            if send_notification_email(email, WELCOME_EMAIL_SUBJECT, WELCOME_EMAIL_BODY):
+                users_collection.update_one(
+                    {"email": email},
+                    {"$set": {"welcome_email_sent": True}}
+                )
+        except Exception:
+            pass
 
         flash("Registration successful! Please log in.", "success")
         return redirect(url_for("login"))
