@@ -309,13 +309,12 @@ html, body {
 }
 
 .button-f {
-    padding-top: 10px;
-    padding-right: 10px;
-    padding-left: 10px;
-    padding-bottom: 10px;
+    padding: 12px 30px;
     font-size: 1.1em;
     color: white;
-    width: 30%;
+    width: auto;
+    min-width: 160px;
+    max-width: 90%;
     background-color: #11023b;
     border: none;
     border-radius: 4px;
@@ -957,7 +956,6 @@ html, body {
     }
 
     .button-f {
-        width: 90%;
         font-size: 1rem;
     }
 
