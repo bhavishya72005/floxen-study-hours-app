@@ -80,7 +80,7 @@ def send_notification_email(recipient: str, subject: str, body: str) -> bool:
     msg.set_content(body)
 
     try:
-        with smtplib.SMTP(EMAIL_HOST, EMAIL_PORT) as smtp:
+        with smtplib.SMTP(EMAIL_HOST, EMAIL_PORT, timeout=5) as smtp:
             smtp.starttls()
             smtp.login(EMAIL_USERNAME, EMAIL_PASSWORD)
             smtp.send_message(msg)
