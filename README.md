@@ -1,6 +1,6 @@
 # 🌟 Floxen Study Hours – Stay Focused, Stay Sharp!
 
-🔗 Live Website: **https://www.floxenstudyhours.com** 
+🔗 Live Website: **https://floxen-study-hours-app.onrender.com** 
 
 <p align="center">
   <img src="static/preview.jpg" alt="Floxen Study Hours Website Preview" width="410" height="390" />
